@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Visual Storytellers — Estúdio AV de Alta Performance</title>
+  <meta name="description" content="Transformamos visão em impacto audiovisual. Estúdio de produção de vídeo e fotografia profissional de alta performance."/>
+  <meta name="keywords" content="estúdio audiovisual, produção vídeo, fotografia profissional, videomaker, showreel"/>
+  <meta property="og:title" content="The Visual Storytellers"/>
+  <meta property="og:description" content="Transformamos Visão em Impacto Audiovisual."/>
+  <meta property="og:type" content="website"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="vst.css"/>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- SKIP LINK -->
+<a href="#main" class="skip-link">Ir para o conteúdo</a>
+
+<!-- ═══════════════════════════════════════════ NAV -->
+<nav class="nav" id="nav" role="navigation" aria-label="Navegação principal">
+  <a href="#home" class="nav__logo" aria-label="The Visual Storytellers">
+    <span class="nav__logo-bracket" aria-hidden="true">[</span>
+    VST
+    <span class="nav__logo-bracket" aria-hidden="true">]</span>
+  </a>
+
+  <ul class="nav__links" id="navLinks" role="menubar">
+    <li><a href="#showcase" class="nav__link" role="menuitem">Showcase</a></li>
+    <li><a href="#servicos" class="nav__link" role="menuitem">Serviços</a></li>
+    <li><a href="#studio"   class="nav__link" role="menuitem">Estúdio</a></li>
+    <li><a href="#processo" class="nav__link" role="menuitem">Processo</a></li>
+  </ul>
+
+  <div class="nav__right">
+    <a href="#contacto" class="nav__cta magnetic" data-magnetic aria-label="Pedir orçamento">
+      <span class="nav__cta-inner">Pedir Orçamento</span>
+    </a>
+    <button class="nav__burger" id="navBurger" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE CTA STICKY -->
+<a href="#contacto" class="mobile-cta" aria-label="Iniciar projeto">Iniciar Projeto →</a>
+
+<main id="main">
+
+<!-- ═══════════════════════════════════════════ HERO -->
+<section class="hero" id="home" aria-labelledby="heroTitle">
+  <!-- Video loop showreel -->
+  <div class="hero__video-wrap" aria-hidden="true">
+    <video
+      class="hero__video"
+      autoplay muted loop playsinline
+      poster="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=1400&q=85"
+      aria-hidden="true">
+      <!-- In production: replace with optimised WebM/MP4 showreel -->
+      <source src="" type="video/webm"/>
+      <source src="" type="video/mp4"/>
+    </video>
+    <!-- Fallback poster image shown when video unavailable -->
+    <img
+      class="hero__poster"
+      src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=1800&q=90"
+      alt=""
+      loading="eager"
+      fetchpriority="high"
+    />
+    <div class="hero__vignette"></div>
+  </div>
+
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <p class="hero__eyebrow" aria-label="Produção audiovisual">
+        <span class="eyebrow-line"></span>
+        Estúdio Audiovisual
+      </p>
+      <h1 class="hero__title" id="heroTitle" aria-label="Transformamos Visão em Impacto Audiovisual.">
+        <!-- Split text rendered by JS -->
+        Transformamos Visão em Impacto Audiovisual.
+      </h1>
+      <p class="hero__sub">
+        Do conceito ao ecrã final — vídeo, fotografia e edição que transformam marcas em referências culturais.
+      </p>
+      <div class="hero__actions">
+        <a href="#showcase" class="btn-primary magnetic" data-magnetic>
+          <span class="btn-inner">Ver Showreel</span>
+          <span class="btn-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="#contacto" class="btn-ghost">Iniciar Projeto</a>
+      </div>
+    </div>
+
+    <div class="hero__reel-indicator" aria-label="Showreel a tocar">
+      <div class="reel-pulse" aria-hidden="true"></div>
+      <span>Showreel 2025</span>
+    </div>
+  </div>
+
+  <div class="hero__scroll-cue" aria-hidden="true">
+    <div class="scroll-track"><div class="scroll-thumb"></div></div>
+    <span>scroll</span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ LOGOS -->
+<div class="logos-bar" aria-label="Clientes que confiam em nós">
+  <div class="container">
+    <p class="logos-bar__label">Confiado por marcas exigentes</p>
+    <div class="logos-track" aria-hidden="true">
+      <div class="logos-inner" id="logosInner">
+        <span>NIKE</span>
+        <span>SAMSUNG</span>
+        <span>RED BULL</span>
+        <span>SPOTIFY</span>
+        <span>ADIDAS</span>
+        <span>NETFLIX</span>
+        <span>APPLE</span>
+        <span>HEINEKEN</span>
+        <!-- duplicated for infinite scroll -->
+        <span>NIKE</span>
+        <span>SAMSUNG</span>
+        <span>RED BULL</span>
+        <span>SPOTIFY</span>
+        <span>ADIDAS</span>
+        <span>NETFLIX</span>
+        <span>APPLE</span>
+        <span>HEINEKEN</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ SERVIÇOS DESTAQUE -->
+<section class="services-highlight" id="servicos" aria-labelledby="servicesTitle">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-label">O que fazemos</p>
+      <h2 class="section-title split-target" id="servicesTitle">
+        Uma visão,<br/><em>três disciplinas.</em>
+      </h2>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-block" aria-labelledby="svcVideo">
+        <div class="service-block__media">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869ad10a2eb?w=700&q=85" alt="Produção de vídeo profissional" loading="lazy"/>
+          <div class="service-block__media-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="service-block__body">
+          <span class="service-num" aria-hidden="true">01</span>
+          <h3 id="svcVideo">Produção de Vídeo</h3>
+          <p>Anúncios, documentários, eventos e filmes institucionais. Do guião ao ecrã final, com câmeras cinema de última geração.</p>
+          <div class="service-block__tags">
+            <span>Anúncio</span>
+            <span>Documentário</span>
+            <span>Evento</span>
+            <span>Institucional</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-block" aria-labelledby="svcFoto">
+        <div class="service-block__media">
+          <img src="https://images.unsplash.com/photo-1554941829-202a0b2403b8?w=700&q=85" alt="Sessão fotográfica profissional" loading="lazy"/>
+          <div class="service-block__media-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="service-block__body">
+          <span class="service-num" aria-hidden="true">02</span>
+          <h3 id="svcFoto">Fotografia</h3>
+          <p>Ensaios de produto, retratos editoriais e cobertura de eventos. Composição e luz que transformam momentos em obras.</p>
+          <div class="service-block__tags">
+            <span>Produto</span>
+            <span>Editorial</span>
+            <span>Evento</span>
+            <span>Retrato</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-block" aria-labelledby="svcEdit">
+        <div class="service-block__media">
+          <img src="https://images.unsplash.com/photo-1601295452898-a1e7caa9fddd?w=700&q=85" alt="Edição e pós-produção em suite profissional" loading="lazy"/>
+          <div class="service-block__media-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="service-block__body">
+          <span class="service-num" aria-hidden="true">03</span>
+          <h3 id="svcEdit">Pós-Produção</h3>
+          <p>Edição, color grading, motion graphics, VFX e sound design. Onde o material bruto se transforma em narrativa impecável.</p>
+          <div class="service-block__tags">
+            <span>Color Grade</span>
+            <span>Motion</span>
+            <span>VFX</span>
+            <span>Sound</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ SHOWCASE -->
+<section class="showcase" id="showcase" aria-labelledby="showcaseTitle">
+  <div class="container">
+    <div class="section-head section-head--flex">
+      <div>
+        <p class="section-label">Portfólio</p>
+        <h2 class="section-title split-target" id="showcaseTitle">Trabalhos <em>recentes.</em></h2>
+      </div>
+      <div class="showcase-filters" role="group" aria-label="Filtrar portfólio">
+        <button class="filter active" data-filter="all">Todos</button>
+        <button class="filter" data-filter="anuncio">Anúncio</button>
+        <button class="filter" data-filter="documentario">Documentário</button>
+        <button class="filter" data-filter="evento">Evento</button>
+        <button class="filter" data-filter="ensaio">Ensaio</button>
+      </div>
+    </div>
+
+    <div class="showcase-grid" id="showcaseGrid" role="list">
+
+      <article class="project-card" data-cat="anuncio" role="listitem" aria-label="Projeto: Nike Run — Anúncio">
+        <div class="project-card__img-wrap">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700&q=85" alt="Nike Run Campaign — anúncio de marca" loading="lazy"/>
+          <div class="project-card__overlay" aria-hidden="true">
+            <span class="project-card__play" aria-hidden="true">▶</span>
+          </div>
+        </div>
+        <div class="project-card__meta">
+          <h3>Nike — Run Free</h3>
+          <span class="project-cat">Anúncio</span>
+        </div>
+      </article>
+
+      <article class="project-card project-card--tall" data-cat="documentario" role="listitem" aria-label="Projeto: Red Bull — Documentário">
+        <div class="project-card__img-wrap">
+          <img src="https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?w=700&q=85" alt="Red Bull — documentário de atletas" loading="lazy"/>
+          <div class="project-card__overlay" aria-hidden="true">
+            <span class="project-card__play" aria-hidden="true">▶</span>
+          </div>
+        </div>
+        <div class="project-card__meta">
+          <h3>Red Bull — No Limits</h3>
+          <span class="project-cat">Documentário</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-cat="ensaio" role="listitem" aria-label="Projeto: Ensaio editorial moda">
+        <div class="project-card__img-wrap">
+          <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=700&q=85" alt="Ensaio de moda editorial" loading="lazy"/>
+          <div class="project-card__overlay" aria-hidden="true">
+            <span class="project-card__play" aria-hidden="true">◎</span>
+          </div>
+        </div>
+        <div class="project-card__meta">
+          <h3>Vogue Portugal</h3>
+          <span class="project-cat">Ensaio</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-cat="evento" role="listitem" aria-label="Projeto: Cobertura de festival">
+        <div class="project-card__img-wrap">
+          <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=700&q=85" alt="Cobertura audiovisual de festival de música" loading="lazy"/>
+          <div class="project-card__overlay" aria-hidden="true">
+            <span class="project-card__play" aria-hidden="true">▶</span>
+          </div>
+        </div>
+        <div class="project-card__meta">
+          <h3>NOS Alive — Cobertura</h3>
+          <span class="project-cat">Evento</span>
+        </div>
+      </article>
+
+      <article class="project-card project-card--wide" data-cat="anuncio" role="listitem" aria-label="Projeto: Samsung Galaxy — campanha">
+        <div class="project-card__img-wrap">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&q=85" alt="Samsung Galaxy — campanha audiovisual" loading="lazy"/>
+          <div class="project-card__overlay" aria-hidden="true">
+            <span class="project-card__play" aria-hidden="true">▶</span>
+          </div>
+        </div>
+        <div class="project-card__meta">
+          <h3>Samsung — Galaxy Unleashed</h3>
+          <span class="project-cat">Anúncio</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-cat="documentario" role="listitem" aria-label="Projeto: Documentário social">
+        <div class="project-card__img-wrap">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=700&q=85" alt="Documentário de impacto social" loading="lazy"/>
+          <div class="project-card__overlay" aria-hidden="true">
+            <span class="project-card__play" aria-hidden="true">▶</span>
+          </div>
+        </div>
+        <div class="project-card__meta">
+          <h3>Humanos — Curta-metragem</h3>
+          <span class="project-cat">Documentário</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ STATS / NÚMEROS -->
+<section class="stats" aria-label="Números do estúdio">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <span class="stat-num" data-count="180" data-suffix="+">0</span>
+        <span class="stat-label">Projectos entregues</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="7" data-suffix=" anos">0</span>
+        <span class="stat-label">De experiência</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="94" data-suffix="%">0</span>
+        <span class="stat-label">Taxa de retorno</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="34" data-suffix="+">0</span>
+        <span class="stat-label">Marcas internacionais</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ STUDIO -->
+<section class="studio" id="studio" aria-labelledby="studioTitle">
+  <div class="container studio__inner">
+    <div class="studio__text">
+      <p class="section-label">O Estúdio</p>
+      <h2 class="section-title split-target" id="studioTitle">
+        Não apenas<br/>fazemos conteúdo.<br/><em>Construímos legado.</em>
+      </h2>
+      <p class="studio__desc">
+        Fundado em 2018, o VST nasceu da obsessão por craft — cada frame conta, cada segundo tem intenção. A nossa equipa de 12 especialistas combina visão artística com domínio técnico para entregar projectos que se destacam antes mesmo de terminarem.
+      </p>
+      <div class="studio__gear">
+        <div class="gear-item">
+          <span class="gear-icon" aria-hidden="true">●</span>
+          <span>RED Cinema V-RAPTOR [X]</span>
+        </div>
+        <div class="gear-item">
+          <span class="gear-icon" aria-hidden="true">●</span>
+          <span>ARRI ALEXA 35</span>
+        </div>
+        <div class="gear-item">
+          <span class="gear-icon" aria-hidden="true">●</span>
+          <span>DJI Inspire 3 + FPV</span>
+        </div>
+        <div class="gear-item">
+          <span class="gear-icon" aria-hidden="true">●</span>
+          <span>DaVinci Resolve Studio</span>
+        </div>
+      </div>
+      <a href="#contacto" class="btn-primary magnetic" data-magnetic>
+        <span class="btn-inner">Iniciar Conversa</span>
+        <span class="btn-arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <div class="studio__visual">
+      <div class="studio__img-grid" aria-hidden="true">
+        <div class="simg simg--main">
+          <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=700&q=85" alt="Equipa do estúdio em trabalho" loading="lazy"/>
+        </div>
+        <div class="simg simg--accent">
+          <img src="https://images.unsplash.com/photo-1453728013993-6d66e9c9123a?w=400&q=80" alt="Câmera de cinema profissional" loading="lazy"/>
+        </div>
+        <div class="studio__tag" aria-label="Localizados em Lisboa, Portugal">
+          <span>Lisboa, Portugal</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ PROCESSO -->
+<section class="processo" id="processo" aria-labelledby="processoTitle">
+  <div class="container">
+    <div class="section-head centered">
+      <p class="section-label">Como trabalhamos</p>
+      <h2 class="section-title split-target" id="processoTitle">Um processo<br/><em>sem surpresas.</em></h2>
+    </div>
+    <div class="processo-steps">
+
+      <div class="step-block" aria-label="Fase 1: Pré-produção">
+        <div class="step-block__num" aria-hidden="true">01</div>
+        <div class="step-block__content">
+          <h3>Pré-Produção</h3>
+          <p>Briefing aprofundado, desenvolvimento criativo, scouting de locações, casting, guião e cronograma de produção. Quando chegamos ao set, cada detalhe está resolvido.</p>
+          <ul aria-label="Entregáveis da pré-produção">
+            <li>Briefing criativo</li>
+            <li>Moodboard & Referências</li>
+            <li>Guião / Storyboard</li>
+            <li>Plano de produção</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="step-divider" aria-hidden="true"><div class="step-line"></div></div>
+
+      <div class="step-block" aria-label="Fase 2: Produção">
+        <div class="step-block__num" aria-hidden="true">02</div>
+        <div class="step-block__content">
+          <h3>Produção</h3>
+          <p>No set ou em locação, operamos com câmeras cinema de última geração, iluminação de estúdio e equipamento de som profissional. Máxima qualidade, mínimo desperdício de tempo.</p>
+          <ul aria-label="Entregáveis da produção">
+            <li>Equipa de cinema completa</li>
+            <li>Gravação multi-câmera</li>
+            <li>Drone & timelapse</li>
+            <li>Cobertura fotográfica</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="step-divider" aria-hidden="true"><div class="step-line"></div></div>
+
+      <div class="step-block" aria-label="Fase 3: Pós-Produção">
+        <div class="step-block__num" aria-hidden="true">03</div>
+        <div class="step-block__content">
+          <h3>Pós-Produção</h3>
+          <p>Edição narrativa, color grading cinematográfico com LUTs personalizadas, motion graphics, VFX, sound design e masterização para todas as plataformas de distribuição.</p>
+          <ul aria-label="Entregáveis da pós-produção">
+            <li>Edição & montagem</li>
+            <li>Color grade DaVinci</li>
+            <li>Motion graphics</li>
+            <li>Entrega multi-formato</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ DEPOIMENTOS -->
+<section class="depoimentos" aria-labelledby="depTitle">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-label">Prova Social</p>
+      <h2 class="section-title split-target" id="depTitle">O que dizem<br/><em>de nós.</em></h2>
+    </div>
+    <div class="dep-grid">
+
+      <blockquote class="dep-card">
+        <p class="dep-card__quote">"O VST não entrega apenas vídeos. Entrega emoção embotelhada. O nosso filme institucional superou todas as expectativas e converteu mais do que qualquer campanha anterior."</p>
+        <footer class="dep-card__author">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=80&q=80" alt="Rui Cardoso, Nike Portugal" loading="lazy"/>
+          <div>
+            <cite>Rui Cardoso</cite>
+            <span>Marketing Director · Nike Portugal</span>
+          </div>
+        </footer>
+      </blockquote>
+
+      <blockquote class="dep-card dep-card--large">
+        <p class="dep-card__quote">"Trabalhámos com estúdios em três continentes. Nenhum tem a capacidade de execução do VST aliada a uma visão criativa desta grandeza. A entrega foi impecável — antes do prazo e acima do briefing."</p>
+        <footer class="dep-card__author">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=80&q=80" alt="Sofia Mendes, Red Bull Media" loading="lazy"/>
+          <div>
+            <cite>Sofia Mendes</cite>
+            <span>Content Lead · Red Bull Media House</span>
+          </div>
+        </footer>
+      </blockquote>
+
+      <blockquote class="dep-card">
+        <p class="dep-card__quote">"As fotos de produto aumentaram a conversão da nossa loja em 34% num mês. ROI imediato. Parceria de longo prazo garantida."</p>
+        <footer class="dep-card__author">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80" alt="Pedro Andrade, Samsung" loading="lazy"/>
+          <div>
+            <cite>Pedro Andrade</cite>
+            <span>Brand Manager · Samsung Ibéria</span>
+          </div>
+        </footer>
+      </blockquote>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ CONTACTO / BRIEFING -->
+<section class="contacto" id="contacto" aria-labelledby="contactoTitle">
+  <div class="contacto__bg" aria-hidden="true"></div>
+  <div class="container">
+    <div class="contacto__inner">
+
+      <div class="contacto__text">
+        <p class="section-label">Próximo passo</p>
+        <h2 class="section-title section-title--light split-target" id="contactoTitle">
+          Vamos criar<br/><em>algo novo.</em>
+        </h2>
+        <p class="contacto__desc">
+          Preencha o briefing rápido. A nossa equipa criativa analisa e responde com uma proposta personalizada em até 24 horas.
+        </p>
+        <div class="contacto__info">
+          <a href="mailto:ola@vst.studio" class="contacto__email">ola@vst.studio</a>
+          <a href="https://wa.me/351910000000" target="_blank" rel="noopener" class="contacto__wa magnetic" data-magnetic>
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" aria-hidden="true"><path d="M14.56 12.07c-.25-.13-1.48-.73-1.71-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.01-1.24-.74-.66-1.25-1.48-1.39-1.73-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.42.08-.16.04-.31-.02-.44-.06-.13-.56-1.36-.77-1.86-.2-.48-.41-.42-.56-.43-.14 0-.31-.01-.47-.01-.17 0-.44.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.13.16 1.75 2.68 4.24 3.76.59.26 1.05.41 1.41.52.59.18 1.13.16 1.56.1.47-.07 1.46-.6 1.66-1.18.21-.57.21-1.06.14-1.17-.06-.1-.23-.16-.48-.28z"/><path d="M10.02 1.5C5.32 1.5 1.5 5.32 1.5 10.02c0 1.5.4 2.91 1.1 4.12L1.5 18.5l4.46-1.17A8.5 8.5 0 1 0 10.02 1.5z"/></svg>
+            WhatsApp Business
+          </a>
+        </div>
+      </div>
+
+      <form class="briefing-form" id="briefingForm" novalidate aria-label="Formulário de briefing">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="bNome">Nome / Marca <span aria-hidden="true">*</span></label>
+            <input type="text" id="bNome" placeholder="—" required autocomplete="organization" aria-required="true"/>
+          </div>
+          <div class="form-field">
+            <label for="bEmail">E-mail <span aria-hidden="true">*</span></label>
+            <input type="email" id="bEmail" placeholder="—" required autocomplete="email" aria-required="true"/>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label>Tipo de projecto <span aria-hidden="true">*</span></label>
+          <div class="type-options" role="group" aria-label="Seleccione o tipo de projecto">
+            <label class="type-opt">
+              <input type="radio" name="tipo" value="video" aria-label="Vídeo"/>
+              <span>▶ Vídeo</span>
+            </label>
+            <label class="type-opt">
+              <input type="radio" name="tipo" value="foto" aria-label="Fotografia"/>
+              <span>◎ Fotografia</span>
+            </label>
+            <label class="type-opt">
+              <input type="radio" name="tipo" value="ambos" aria-label="Ambos"/>
+              <span>⬡ Ambos</span>
+            </label>
+            <label class="type-opt">
+              <input type="radio" name="tipo" value="edicao" aria-label="Só edição"/>
+              <span>✂ Só Edição</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="bOrcamento">Orçamento estimado</label>
+            <select id="bOrcamento" aria-label="Seleccione o orçamento estimado">
+              <option value="">— Seleccionar</option>
+              <option>Menos de €2.000</option>
+              <option>€2.000 – €5.000</option>
+              <option>€5.000 – €10.000</option>
+              <option>€10.000 – €25.000</option>
+              <option>Acima de €25.000</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="bPrazo">Prazo desejado</label>
+            <select id="bPrazo" aria-label="Seleccione o prazo desejado">
+              <option value="">— Seleccionar</option>
+              <option>Urgente (menos de 1 semana)</option>
+              <option>1–2 semanas</option>
+              <option>1 mês</option>
+              <option>1–3 meses</option>
+              <option>Sem prazo definido</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="bDescricao">Descreva o projecto</label>
+          <textarea id="bDescricao" rows="4" placeholder="— Contexto, objectivos, referências..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit magnetic" data-magnetic id="formSubmit">
+          <span class="btn-inner">Enviar Briefing</span>
+          <span class="btn-arrow" aria-hidden="true">↗</span>
+        </button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════════════════════════════════════ FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <p class="footer__logo">
+          <span class="footer__logo-bracket">[</span>VST<span class="footer__logo-bracket">]</span>
+        </p>
+        <p class="footer__tagline">The Visual Storytellers</p>
+        <p class="footer__sub">Lisboa, Portugal · Disponíveis globalmente</p>
+      </div>
+      <nav class="footer__nav" aria-label="Links do rodapé">
+        <div class="footer__col">
+          <h4>Estúdio</h4>
+          <a href="#showcase">Showcase</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#studio">Estúdio</a>
+          <a href="#processo">Processo</a>
+        </div>
+        <div class="footer__col">
+          <h4>Contacto</h4>
+          <a href="mailto:ola@vst.studio">ola@vst.studio</a>
+          <a href="tel:+351910000000">+351 910 000 000</a>
+          <a href="https://wa.me/351910000000" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <div class="footer__col">
+          <h4>Social</h4>
+          <a href="#" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+          <a href="#" target="_blank" rel="noopener" aria-label="Vimeo">Vimeo</a>
+          <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 The Visual Storytellers · NIF: 123 456 789</p>
+      <p class="footer__craft">Crafted with obsession.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- GSAP CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="vst.js"></script>
+</body>
+</html>
